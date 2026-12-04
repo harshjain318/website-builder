@@ -1,5 +1,8 @@
 # AI Builds My Website (Laravel + MySQL + Gemini)
 
+Live demo: https://website-builder-production-3aae686c.up.railway.app
+
+
 A business owner gives a name + city, links, pasted text, PDFs and photos. The app reads and searches,
 extracts **cited facts**, asks the user whenever something is unclear, then generates a website they can
 edit, partially regenerate and publish to a public URL.
